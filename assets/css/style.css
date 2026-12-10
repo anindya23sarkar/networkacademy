@@ -68,3 +68,5 @@ body.dark .detail-panel,body.dark .detail-aside{background:#102238}
 
 /* Course schedule dates */
 .course-dates{margin:10px 0 0;color:var(--muted);font-size:12px;line-height:1.5}.detail-aside p strong{color:var(--ink)}
+
+.course-date-banner{padding:18px 0;background:var(--surface,#f4f7fb);border-bottom:1px solid var(--border,#dce3ec)}.course-date-banner .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.course-date-banner span{font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--muted,#64748b)}.course-date-banner strong{font-size:1rem;color:var(--text,#172033)}.course-dates{margin:12px 0 4px;font-size:.88rem;font-weight:650;color:var(--accent,#2563eb)}@media(max-width:600px){.course-date-banner .wrap{align-items:flex-start;flex-direction:column;gap:6px}}
