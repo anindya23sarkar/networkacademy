@@ -12,6 +12,8 @@ fetch('../../data/courses.json').then(response=>{
   setText('detail-overview',course.overview);
   setText('detail-for',course.for);
   setText('detail-duration',course.duration);
+  setText('detail-start-date',course.startDate);
+  setText('detail-end-date',course.endDate);
   setText('detail-duration-note',course.durationNote);
   setText('detail-status','FREE COURSE');
   document.getElementById('detail-topics').innerHTML=course.topics.map(item=>'<li>'+escapeHTML(item)+'</li>').join('');
