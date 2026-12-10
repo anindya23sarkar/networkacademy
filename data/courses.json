@@ -34,7 +34,9 @@
         "Describe Ethernet, IPv4, routing, TCP/UDP and application-layer services.",
         "Build a simple LAN and use network testing utilities."
       ],
-      "durationNote": "Cisco's published CCST Networking curriculum lists 22 hours for this course; Cisco identifies it as available instructor-led or self-paced."
+      "durationNote": "Cisco's published CCST Networking curriculum lists 22 hours for this course; Cisco identifies it as available instructor-led or self-paced.",
+      "startDate": "7 September 2026",
+      "endDate": "1 January 2027"
     },
     {
       "id": 2,
@@ -65,7 +67,9 @@
         "Describe the operation of Cisco routers and switches.",
         "Troubleshoot basic network connectivity issues."
       ],
-      "durationNote": "Cisco's published CCST Networking curriculum lists 14 hours for this course; Cisco identifies it as available instructor-led or self-paced."
+      "durationNote": "Cisco's published CCST Networking curriculum lists 14 hours for this course; Cisco identifies it as available instructor-led or self-paced.",
+      "startDate": "7 September 2026",
+      "endDate": "1 January 2027"
     },
     {
       "id": 3,
@@ -95,7 +99,9 @@
         "Explain common endpoint threats, vulnerabilities and attacks.",
         "Describe essential steps to configure secure user access on a network."
       ],
-      "durationNote": "Cisco's published CCST Networking curriculum lists 12 hours for this course; Cisco identifies it as available instructor-led or self-paced."
+      "durationNote": "Cisco's published CCST Networking curriculum lists 12 hours for this course; Cisco identifies it as available instructor-led or self-paced.",
+      "startDate": "7 September 2026",
+      "endDate": "1 January 2027"
     },
     {
       "id": 4,
@@ -126,7 +132,9 @@
         "Describe firewall technologies, cloud security and cryptography.",
         "Understand network security data and evaluate security alerts."
       ],
-      "durationNote": "Cisco's current Network Defense course page lists 27 hours and labels this version instructor-led. A separate self-paced duration is not stated here."
+      "durationNote": "Cisco's current Network Defense course page lists 27 hours and labels this version instructor-led. A separate self-paced duration is not stated here.",
+      "startDate": "7 September 2026",
+      "endDate": "1 January 2027"
     },
     {
       "id": 5,
@@ -158,7 +166,9 @@
         "Explain TCP/IP protocols and configure wireless router security.",
         "Troubleshoot common home and small-business network issues."
       ],
-      "durationNote": "Cisco's course catalog lists a 65-hour instructor-led course. This is not presented as a self-paced duration."
+      "durationNote": "Cisco's course catalog lists a 65-hour instructor-led course. This is not presented as a self-paced duration.",
+      "startDate": "7 September 2026",
+      "endDate": "1 January 2027"
     },
     {
       "id": 6,
@@ -189,7 +199,9 @@
         "Review secure network communication and protection principles.",
         "Use the official course page to confirm the current curriculum and assessment details."
       ],
-      "durationNote": "Cisco's available Network Security material varies by curriculum and delivery. No duration is displayed here until the exact self-paced course version can be confirmed."
+      "durationNote": "Cisco's available Network Security material varies by curriculum and delivery. No duration is displayed here until the exact self-paced course version can be confirmed.",
+      "startDate": "7 September 2026",
+      "endDate": "1 January 2027"
     }
   ]
 }
