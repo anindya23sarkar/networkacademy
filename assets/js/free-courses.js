@@ -18,7 +18,7 @@ function render(){
       <div class="card-top"><span class="course-icon">⌘</span><span class="free-tag">FREE COURSE</span></div>
       <h3>${escapeHTML(course.title)}</h3>
       <p>${escapeHTML(course.description)}</p>
-      <div class="card-meta"><span class="meta-pill">${escapeHTML(course.category)}</span><span class="meta-pill">${escapeHTML(course.duration)}</span></div>
+      <div class="card-meta"><span class="meta-pill">${escapeHTML(course.category)}</span><span class="meta-pill">${escapeHTML(course.duration)}</span></div><p class="course-dates">Course period: ${escapeHTML(course.startDate)} – ${escapeHTML(course.endDate)}</p>
       <a class="course-link" href="courses/${encodeURIComponent(course.slug)}.html">Explore this course <span>→</span></a>
     </article>`).join(''):'<div class="directory-empty">We couldn\'t find a course matching your search. Please try another keyword or category.</div>';
 }
